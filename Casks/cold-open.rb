@@ -1,6 +1,6 @@
 cask "cold-open" do
-  version "0.1.0-beta.21"
-  sha256 "350c3653104b71dbe3db5fcabe4cc0c180e2136292427ac08a2599b40c935abc"
+  version "0.1.0-beta.22"
+  sha256 "b78ac517495af0bb41babc73a42cf8d54048e6f96956ebf5fba421fb1f189189"
 
   url "https://github.com/MIM18-code/cold-open/releases/download/v#{version}/ColdOpen-#{version}.dmg"
   name "Cold Open"
@@ -18,6 +18,7 @@ cask "cold-open" do
   depends_on macos: :sonoma
 
   app "Cold Open.app"
+  binary "#{appdir}/Cold Open.app/Contents/Resources/bin/cold-open"
 
   zap trash: [
     "~/Library/Application Support/Cold Open",
