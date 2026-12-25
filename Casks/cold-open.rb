@@ -1,6 +1,6 @@
 cask "cold-open" do
-  version "0.1.0-beta.43"
-  sha256 "443c738015e9edcd457edbce224d58d1e035bb76e571261232ce7547134ee043"
+  version "0.1.0-beta.44"
+  sha256 "4f96127fedd831feb16ec008a7fe7a7f5563468dee9c702b668e1abdd92773cd"
 
   url "https://github.com/MIM18-code/cold-open/releases/download/v#{version}/ColdOpen-#{version}.dmg"
   name "Cold Open"
